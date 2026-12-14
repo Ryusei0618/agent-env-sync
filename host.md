@@ -3,7 +3,7 @@ title: 本机公用底座
 ---
 
 # 本机公用底座
-Updated: 2026-12-14 19:42
+Updated: 2026-12-14 20:00
 
 本页只记录当前实测有效的最新快照，不记历史变更。未实测项一律标注「未核实」。
 
@@ -41,9 +41,9 @@ Updated: 2026-12-14 19:42
 - 捆绑环境已装：numpy 2.3.5、pandas 3.0.1、python-docx 1.2.0、python-pptx 1.0.2、openpyxl 3.1.5、Pillow 12.3.0、lxml 6.1.3、XlsxWriter 3.2.9。
 - 捆绑环境未装：pypdf、matplotlib、requests、beautifulsoup4（`import` 均报 ModuleNotFoundError，实测）。
 - PATH 上的 Python：`E:\Zcode Data\.venv\Scripts\python.exe`，版本 3.12.13，属另一执行器环境，仅在需要其独有包时按全路径调用。
-- 该环境已装：numpy 2.5.2、pandas 3.0.5、python-docx 1.2.0、python-pptx 1.0.2、openpyxl 3.1.5、Pillow 12.3.0、lxml 6.1.2、matplotlib 3.11.1、pypdf 6.16.2。
+- 该环境已装：numpy 2.5.2、pandas 3.0.5、python-docx 1.2.0、python-pptx 1.0.2、openpyxl 3.1.5、Pillow 12.3.0、lxml 6.1.2、matplotlib 3.11.1、pypdf 6.16.2、pymupdf 1.28.2、edge-tts 7.4.2。
 - 不可用解释器：`python3` 指向 `C:\Users\PC\AppData\Local\Microsoft\WindowsApps\python3.exe`，是应用商店占位程序，不可当解释器用。
-- 选型结论：常规办公文档与数据处理走捆绑 Python；需要 matplotlib 或 pypdf 时改调 ZCode venv 全路径，不往捆绑环境装包。
+- 选型结论：常规办公文档与数据处理走捆绑 Python；需要 matplotlib、pypdf、pymupdf 或 edge-tts 时改调 ZCode venv 全路径，不往捆绑环境装包。
 
 ## 五、两套 Node
 
@@ -76,7 +76,7 @@ Updated: 2026-12-14 19:42
 
 ## 九、缺失与半可用工具
 
-- 实测缺失：7z、code（VS Code CLI）、magick（ImageMagick）、tesseract、rclone、wmic（系统已移除该命令）。
+- 实测缺失：7z、code（VS Code CLI）、magick（ImageMagick）、rg（ripgrep）、tesseract、rclone、wmic（系统已移除该命令）。
 - 实测可用：git 2.55.0.windows.4（`E:\Zcode tools\Git\cmd\git.exe`）、gh（`E:\Zcode tools\bin\gh.exe`）、curl（系统自带）、ffmpeg 与 ffprobe（`E:\Zcode tools\ffmpeg\bin`）、adb（`E:\Zcode tools\platform-tools`）、scrcpy、yt-dlp（`E:\Zcode Data\.venv\Scripts`）、pwsh。
 - 坑：`E:\Zcode tools\nodejs\git.cmd` 这个包装脚本指向已不存在的 `E:\DSH\Git\cmd\git.exe`，直接调用报「系统找不到指定的路径」；必须用 `E:\Zcode tools\Git\cmd\git.exe` 全路径。
 
