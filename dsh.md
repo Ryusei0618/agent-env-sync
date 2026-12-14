@@ -3,7 +3,7 @@ title: DSH 执行器环境档案
 ---
 
 # DSH 执行器环境档案
-Updated: 2026-12-14 21:28
+Updated: 2026-12-14 21:40
 
 本页只记录当前实测有效的最新快照。公用底座（硬件、编码、双 Python/Node）见 `host.html`，本页不重复。
 
@@ -54,9 +54,9 @@ Updated: 2026-12-14 21:28
 - MCP 资源（3）：`list_mcp_resources`、`list_mcp_resource_templates`、`read_mcp_resource`。
 - 浏览器 MCP：24 个 `mcp__playwright-mcp__browser_*` 工具（本会话已注入，可用）。
 
-## 六、已挂载插件与 Bundle（21 个）
+## 六、已挂载插件与 Bundle（22 个）
 
-- 官方基础：`@deepseek-ai/dsh-base`、`@deepseek-ai/dsh-web-app`、`@deepseek-ai/dsh-desktop-host`、`@deepseek-ai/dsh-experimental-session-titles-bundle`、`@deepseek-ai/dsh-experimental-session-search`、`@deepseek-ai/dsh-experimental-plugin-market-bundle`、`@deepseek-ai/dsh-timeline`。
+- 官方基础：`@deepseek-ai/dsh-base`、`@deepseek-ai/dsh-web-app`、`@deepseek-ai/dsh-desktop-host`、`@deepseek-ai/dsh-experimental-session-titles-bundle`、`@deepseek-ai/dsh-experimental-session-search`、`@deepseek-ai/dsh-experimental-plugin-market-bundle`、`@deepseek-ai/dsh-timeline`、`@deepseek-ai/dsh-session-auto-resume`（Host 重启后恢复被中断的会话：正常结束的会话直接恢复，异常退出先询问；参数 `policy`/`unsettledPolicy`/`settleMs`/`concurrency`/`selectionLimit` 用默认）。
 - 界面增强：`dsh-better-sidebar` 0.35.1、`dsh-startup-screen` 1.3.1、`dsh-whale-widget` 0.4.2、`dsh-plugin-wallpaper-engine` 1.5.4。
 - 功能插件：`dsh-usage-statistics-panel` 0.3.4、`dsh-rewind-plugin` 0.28.0、`dsh-context` 0.95.0、`dsh-free-search` 1.1.2、`@y1x1n/dsh-prompt-optimizer` 0.7.0。
 - 内容与生态：`@a9i5k4/dsh-ark9canvas` 0.4.1、`@michengai/dsh-archive-manager` 1.8.2、`@tencent-connect/dsh-qqbot` 0.5.6、`dsh-meme` 0.2.0、`@chengze/dsh-skill-manager` 0.2.5。
