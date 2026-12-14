@@ -3,7 +3,7 @@ title: 本机公用底座
 ---
 
 # 本机公用底座
-Updated: 2026-12-14 19:25
+Updated: 2026-12-14 19:42
 
 本页只记录当前实测有效的最新快照，不记历史变更。未实测项一律标注「未核实」。
 
@@ -48,7 +48,7 @@ Updated: 2026-12-14 19:25
 ## 五、两套 Node
 
 - DSH 捆绑 Node：`C:\Users\PC\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe`，版本 24.21.0；同目录无 npm 可执行文件（实测缺失）。
-- 捆绑 pnpm：版本 11.28.5（运行时清单记载），入口 `C:\Users\PC\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\pnpm\bin\pnpm.mjs`，本轮未实际运行，标「未核实」。
+- 捆绑 pnpm：版本 11.28.5（运行时清单记载），入口 `C:\Users\PC\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\pnpm\bin\pnpm.mjs`，未实际运行，标「未核实」。
 - PATH 上的 Node：`E:\Zcode tools\nodejs\node.exe`，版本 24.19.0；npm 12.0.2 可用。
 - PATH 上的 pnpm：`E:\Zcode tools\nodejs\pnpm.ps1` 存在但执行报错，内部指向的 `node_modules\pnpm\pnpm` 不存在，实测不可用。
 - 选型结论：跑 npm 脚本走 PATH 上的 Node；捆绑 Node 只用于 DSH 自身运行时，不依赖其 npm。
@@ -56,9 +56,9 @@ Updated: 2026-12-14 19:25
 ## 六、共用 node_modules 与公用库
 
 - 捆绑 `...\dependencies\node\node_modules` 实测只有一个 `README.txt`，无任何第三方包，不能当公用库用。
-- 实际在用的 node 依赖在 `E:\DSH Data\ppt\node_modules`，20 个包目录，核心为 pptxgenjs、jszip、image-size。
+- 现成可复用的两套项目级依赖：`E:\DSH Data\ppt\node_modules`（20 个包，核心 pptxgenjs、jszip、image-size），`E:\DSH Data\docx\node_modules`（23 个包，核心 docx 9.7.1、jszip 3.10.2、xml-js 1.0.1、nanoid、sax）。
 - 插件依赖在 `C:\Users\PC\.dsh\profiles\desktop\node_modules`，pnpm 结构，供 DSH 插件使用。
-- 结论：新任务需要 node 包时在项目目录内单独安装，不指望全局或捆绑目录。
+- 结论：新任务需要 node 包时在项目目录内单独安装，不指望全局或捆绑目录；做 pptx 与 docx 时优先复用上面两套现成依赖。
 
 ## 七、WPS 与 Edge
 
