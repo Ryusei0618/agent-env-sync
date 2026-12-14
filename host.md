@@ -3,7 +3,7 @@ title: 本机公用底座
 ---
 
 # 本机公用底座
-Updated: 2026-12-14 20:00
+Updated: 2026-12-14 21:24
 
 本页只记录当前实测有效的最新快照，不记历史变更。未实测项一律标注「未核实」。
 
@@ -38,8 +38,8 @@ Updated: 2026-12-14 20:00
 ## 四、两套 Python
 
 - DSH 捆绑 Python：`C:\Users\PC\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe`，版本 3.12.14，默认解释器。
-- 捆绑环境已装：numpy 2.3.5、pandas 3.0.1、python-docx 1.2.0、python-pptx 1.0.2、openpyxl 3.1.5、Pillow 12.3.0、lxml 6.1.3、XlsxWriter 3.2.9。
-- 捆绑环境未装：pypdf、matplotlib、requests、beautifulsoup4（`import` 均报 ModuleNotFoundError，实测）。
+- 捆绑环境已装：numpy 2.3.5、pandas 3.0.1、python-docx 1.2.0、python-pptx 1.0.2、openpyxl 3.1.5、Pillow 12.3.0、lxml 6.1.3、XlsxWriter 3.2.9、pypdf 6.21.4。
+- 捆绑环境未装：matplotlib、requests、beautifulsoup4（`import` 均报 ModuleNotFoundError，实测）；pypdf 6.21.4 已随 0.3.0-rc.2 捆绑环境自带。
 - PATH 上的 Python：`E:\Zcode Data\.venv\Scripts\python.exe`，版本 3.12.13，属另一执行器环境，仅在需要其独有包时按全路径调用。
 - 该环境已装：numpy 2.5.2、pandas 3.0.5、python-docx 1.2.0、python-pptx 1.0.2、openpyxl 3.1.5、Pillow 12.3.0、lxml 6.1.2、matplotlib 3.11.1、pypdf 6.16.2、pymupdf 1.28.2、edge-tts 7.4.2。
 - 不可用解释器：`python3` 指向 `C:\Users\PC\AppData\Local\Microsoft\WindowsApps\python3.exe`，是应用商店占位程序，不可当解释器用。
@@ -47,7 +47,7 @@ Updated: 2026-12-14 20:00
 
 ## 五、两套 Node
 
-- DSH 捆绑 Node：`C:\Users\PC\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe`，版本 24.21.0；同目录无 npm 可执行文件（实测缺失）。
+- DSH 捆绑 Node：`C:\Users\PC\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe`，版本 24.22.3；同目录无 npm 可执行文件（实测缺失）。
 - 捆绑 pnpm：版本 11.28.5（运行时清单记载），入口 `C:\Users\PC\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\pnpm\bin\pnpm.mjs`，未实际运行，标「未核实」。
 - PATH 上的 Node：`E:\Zcode tools\nodejs\node.exe`，版本 24.19.0；npm 12.0.2 可用。
 - PATH 上的 pnpm：`E:\Zcode tools\nodejs\pnpm.ps1` 存在但执行报错，内部指向的 `node_modules\pnpm\pnpm` 不存在，实测不可用。
