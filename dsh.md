@@ -3,7 +3,7 @@ title: DSH 执行器环境档案
 ---
 
 # DSH 执行器环境档案
-Updated: 2026-12-14 21:40
+Updated: 2026-12-15 03:22
 
 本页只记录当前实测有效的最新快照。公用底座（硬件、编码、双 Python/Node）见 `host.html`，本页不重复。
 
@@ -32,11 +32,11 @@ Updated: 2026-12-14 21:40
 - Python 站点包目录：`...\dependencies\python\Lib\site-packages`，已装库清单见 `host.html` 第四节。
 - 取路径的正规做法：调用 `load_workspace_dependencies`，不要手写版本号路径。
 
-## 四、已挂载技能（共 18 个）
+## 四、已挂载技能（共 19 个）
 
 - 内置技能 9 个：`diagnose-windows-sandbox-acl`、`dsh-doc`、`dsh-upgrade-plugin`、`office`、`office-docx`、`office-pptx`、`office-xlsx`、`official-plugins`、`personalized-pages`。
 - 用户技能目录：`C:\Users\PC\.dsh\skills`。
-- 用户技能 9 个（均有 SKILL.md 且本会话可用）：`draw`、`local-draw`、`photoshop`、`ppt-method`、`review-page`、`ui-ux-pro-max`、`video-production`、`word-method`、`xiaod-companion`。
+- 用户技能 10 个（均有 SKILL.md 且本会话可用）：`cutout`、`draw`、`local-draw`、`photoshop`、`ppt-method`、`review-page`、`ui-ux-pro-max`、`video-production`、`word-method`、`xiaod-companion`。
 - 目录内另有 2 个目录无 SKILL.md，实测未识别为技能：`fy-code-animation`、`motion-showreel`。
 - 技能管理插件：`@chengze/dsh-skill-manager` 0.2.5，已挂载。
 
