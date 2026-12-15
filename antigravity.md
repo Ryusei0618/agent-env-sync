@@ -3,7 +3,7 @@ title: 反重力执行器档案
 ---
 
 # 反重力执行器档案
-Updated: 2026-12-14 19:58
+Updated: 2026-12-15 15:35
 
 本页只记录当前实测有效的最新快照。公用底座（硬件、编码、双 Python/Node）见 `host.html`，本页不重复。
 
@@ -32,8 +32,8 @@ Updated: 2026-12-14 19:58
 - 缺失内置工具：无 `glob`、`grep`、`web_fetch`；文件检索与网页正文抓取经 `run_command`（pwsh / `curl.exe --ssl-no-revoke` / Python）或 `browser` 子代理替代。
 - 内置子代理（4 个）：`self`、`research`（无网络只读沙箱）、`browser`（内置 webview 浏览器，建议配 `flash` 模型）、`image-generator`。
 - MCP 状态：`C:\Users\PC\.gemini\config\mcp_config.json` 为 0 字节，当前未挂载任何 MCP Server。
-- 插件与 Sidecar（`GetAllPlugins` 共 4 个）：用户插件 3 个在 `C:\Users\PC\.gemini\config\plugins\`（`local-env-adapt` 1.0.0、`workflow-rules` 1.0.0、`token-stats` 1.0.0），加内置 `swarm`；`sidecars` 登记 `context-viewer/panel`、`swarm/swarm_board`、`token-stats/dashboard`；`list_plugin_accounts` 无已声明登录插件。
-- Skills 现状：自建业务 Skills 目录（`C:\Users\PC\.gemini\config\skills\`、`C:\Users\PC\.gemini\antigravity\skills\`、`E:\Antigravity Data\.agents\`）均未建立；内置平台 Skills 位于 `C:\Users\PC\.gemini\antigravity\builtin\skills\`（18 个目录，本会话暴露 13 个按需技能），另有 `builtin\contrib\skills\document_deliverables`。
+- 插件与 Sidecar（`GetAllPlugins` 共 5 个）：用户插件 4 个在 `C:\Users\PC\.gemini\config\plugins\`（`local-env-adapt` 1.0.0、`workflow-rules` 1.0.0、`token-stats` 1.0.0、`media-studio` 1.0.0），加内置 `swarm`；`sidecars` 登记 `context-viewer/panel`、`swarm/swarm_board`、`token-stats/dashboard`；`list_plugin_accounts` 无已声明登录插件。
+- Skills 现状：已通过用户插件 `media-studio` 迁入 `video-production`（`C:\Users\PC\.gemini\config\plugins\media-studio\skills\video-production\`，就地只读复用 `C:\Users\PC\.dsh\skills\fy-code-animation`、`C:\Users\PC\.dsh\skills\motion-showreel`、`E:\DSH Data\代码动画库` 与 `E:\DSH Data\备忘录\工具\render_gpu.mjs`）；独立自建 Skills 目录（`C:\Users\PC\.gemini\config\skills\`、`C:\Users\PC\.gemini\antigravity\skills\`、`E:\Antigravity Data\.agents\`）未建立；内置平台 Skills 位于 `C:\Users\PC\.gemini\antigravity\builtin\skills\`（18 个目录，本会话暴露 13 个按需技能），另有 `builtin\contrib\skills\document_deliverables`。
 
 ## 五、规则文件与限制
 
